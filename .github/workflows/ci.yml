@@ -1,0 +1,51 @@
+name: Docs & Deck Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify markdown links and standalone deck
+        run: |
+          python - <<'EOF'
+          import pathlib, re, sys
+
+          root = pathlib.Path(".")
+          broken = []
+          for md in sorted(root.rglob("*.md")):
+              text = md.read_text(encoding="utf-8")
+              for match in re.finditer(r"\]\(([^)#]+)(?:#[^)]*)?\)", text):
+                  link = match.group(1)
+                  if link.startswith(("http://", "https://", "mailto:")):
+                      continue
+                  if not (md.parent / link).exists():
+                      broken.append(f"{md}: {link}")
+
+          deck = root / "deck" / "index.html"
+          if not deck.is_file():
+              print("ERROR: deck/index.html is missing")
+              sys.exit(1)
+
+          deck_text = deck.read_text(encoding="utf-8")
+          ext_refs = re.findall(r'(?:src|href)="https?://[^"]+"', deck_text)
+
+          if broken:
+              print("Broken relative links:\n" + "\n".join(broken))
+              sys.exit(1)
+          if ext_refs:
+              print(f"External refs found in deck/index.html: {ext_refs}")
+              sys.exit(1)
+
+          print("OK: 0 broken markdown links; deck/index.html exists with 0 external refs.")
+          EOF
