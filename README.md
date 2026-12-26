@@ -1,32 +1,86 @@
 # Zepto Print — 0-to-1 Product Discovery Case Study
 
-> **Portfolio Case Study Framing:** Independent product discovery and 0-to-1 strategy concept exploring an on-demand 10-minute document, photo, and academic printing vertical inside Zepto dark stores. *All market sizing, unit economics, and research templates are illustrative bottom-up estimates or explicitly labeled simulated discovery artifacts—not proprietary Zepto data or a course submission.*
+![0-to-1 Product Discovery](https://img.shields.io/badge/Stage-0--to--1%20Product%20Discovery-5A189A?style=flat-square)
+![Quick Commerce](https://img.shields.io/badge/Domain-Quick%20Commerce-1B7F5C?style=flat-square)
+![Unit Economics](https://img.shields.io/badge/Model-Unit%20Economics%20Verified-171717?style=flat-square)
+![10-Slide Deck](https://img.shields.io/badge/Deck-10%20Interactive%20Slides-5A189A?style=flat-square)
+![3-Min Script](https://img.shields.io/badge/Walkthrough-3--Min%20Script-1B7F5C?style=flat-square)
+
+> **Executive Memo Framing:** Independent 0-to-1 product discovery and strategy case study evaluating an on-demand 10-minute document, photo, and academic printing vertical inside Zepto dark stores. *All market sizing, unit economics, and research templates are illustrative bottom-up estimates or explicitly labeled simulated discovery artifacts—not proprietary Zepto data or a course submission.*
 
 ---
 
 ## Executive Summary
 
-**Zepto Print** turns existing urban dark stores into hyperlocal, 10-minute print-and-deliver nodes. By adding a compact, ₹1.0L commercial printer pod (~12 sq ft) to high-density dark stores near university clusters, residential high-rises, and co-working corridors, Zepto can monetize idle off-peak store and rider capacity while opening a high-frequency, low-SKU wedge into urgent document printing.
+**Zepto Print** converts existing urban dark stores into hyperlocal, 10-minute print-and-deliver nodes. Installing a compact ₹1.0L commercial printer pod (~12 sq ft) inside Tier-A dark stores near universities, residential high-rises, and co-working hubs lets Zepto monetize idle off-peak capacity (9–11 AM, 2–5 PM) with a high-frequency, zero-perishable-inventory utility wedge.
 
-### Why This Wedge Matters
-1. **High-urgency, zero-inventory economics:** No SKUs to spoil or forecast; raw inputs (75 GSM paper, toner, kraft sleeves) are shelf-stable commodities with **~68.9% gross margin before delivery**.
-2. **Dark-store utilization lift:** Print demand peaks during midday academic/work hours (9–11 AM, 2–5 PM)—complementing grocery peaks (morning milk & evening dinner).
-3. **Basket-bundling flywheel:** Standalone orders clear **+₹20.83 CM2/order** (21.9%), while print orders bundled into grocery carts clear **+₹33.83 CM2/order** (44.5%) after ₹6 marginal delivery cost and allocated store fixed cost—driving higher order frequency and stationery attach.
-4. **Trust as differentiation:** Privacy-first auto-deletion (zero-retention print pipeline) removes the #1 objection preventing professionals and legal filers from emailing PDFs to neighborhood print shops.
+### Strategic Thesis
+- **High-margin, low-SKU commodity inputs:** 75 GSM paper, high-yield toner, and rigid kraft/poly sleeves deliver **68.9% gross margin before delivery** on a ₹95 standalone base order.
+- **Off-peak utilization lift:** Print demand complements—rather than collides with—dinner and morning grocery peaks.
+- **Bundling flywheel:** Standalone orders clear **+₹20.83 CM2 (21.9%)**, while print orders bundled into grocery carts clear **+₹33.83 CM2 (44.5%)** after marginal rider cost drops from ₹38 to ₹6.
+- **Privacy as differentiation:** A zero-retention pipeline with visible auto-deletion removes the #1 objection keeping professionals and legal/KYC filers away from neighborhood shops.
 
 ---
 
-## Headline Metrics (Illustrative Base Case)
+## Headline Metrics Callout (Illustrative Base Case)
 
-| Metric | Estimate | Basis |
+| Metric | Estimate | Basis / Reference |
 |---|---|---|
-| **India Urban Print TAM** | ~₹10,800 Cr / yr (~$1.29B) | ~60M urban HH/students/SOHO × ~₹1,800/yr out-of-home print spend |
-| **Q-Commerce Serviceable SAM** | ~₹1,800 Cr / yr (~$214M) | ~15M active q-commerce users × 12 urgent orders/yr × ₹100 AOV |
-| **Zepto Print Year-3 SOM** | ~₹78.9 Cr / yr (~$9.4M) | 350 dark stores × 65 orders/day × 365 days × ₹95 AOV (~4.4% of SAM) |
-| **Blended CM1 (before fixed store)** | **₹32.05 / order (36.3%)** | 65% standalone (₹27.50 CM1) / 35% bundled (₹40.50 CM1) |
-| **Blended CM2 (at 45 orders/day)** | **₹25.38 / order (28.7%)** | After ₹300/day fixed printer, AMC, space & power allocation |
-| **Break-Even Volume / Store** | **10 orders / day** | Blended mix covering ₹300/day fixed store cost (11 standalone-only) |
-| **Hardware Payback / Store** | **~2.7 months (~80 days)** | ₹1,00,000 pod capex ÷ ₹1,253/day net cash contribution @ 45 orders/day |
+| **India Urban Print TAM** | **~₹10,800 Cr / yr** (~$1.29B) | ~60M urban HH, students & SOHO × ₹1,800/yr out-of-home print spend |
+| **Q-Commerce Serviceable SAM** | **~₹1,800 Cr / yr** (~$214M) | ~15M active q-commerce users × 12 urgent orders/yr × ₹100 AOV |
+| **Zepto Print Year-3 SOM** | **~₹78.9 Cr / yr** (~$9.4M) | 350 Tier-A stores × 65 orders/day × 365 days × ₹95 AOV (4.4% of SAM) |
+| **Total GMV Influenced (Yr 3)** | **~₹122.5 Cr / yr** | Adds ₹43.6 Cr from 35% attach rate × ₹150 incremental grocery/stationery cart |
+| **Break-Even Volume / Store** | **10 orders / day** | Blended 65/35 mix covering ₹300/day fixed cost (11 standalone-only) |
+| **Hardware Payback / Store** | **~80 days (~2.7 mo)** | ₹1,00,000 pod capex ÷ ₹1,253/day net cash contribution @ 45 orders/day |
+| **Target Fulfillment SLA** | **≤ 10 min doorstep** | Store queue-to-sleeve p90 ≤ 3.5 min; grocery dispatch regression ≤ +20 sec |
+
+---
+
+## End-to-End Dark-Store Fulfillment & Privacy Architecture
+
+```mermaid
+flowchart LR
+    %% Horizontal flow showing security boundaries from upload to hard-delete and delivery
+    U["Customer Upload: PDF or JPG via TLS 1.3"] --> S["Ephemeral Encrypted Storage: KMS + 30-Min TTL"]
+    S -->|"Single-use signed URL"| P["Dark-Store Print Pod: RAM-Only Spooler"]
+    P --> QC["Blind Cover QC: Opaque Kraft Sleeve"]
+    P -->|"JOB_COMPLETE webhook"| AD["Auto-Delete Timer: Hard Purge + Receipt"]
+    S -->|"Fail-safe TTL expiry"| AD
+    QC --> RB["Rider Batching: Bundled or Standalone"]
+    RB --> D["10-Min Doorstep Delivery"]
+```
+
+---
+
+## Customer Journey & Opportunity Flow
+
+```mermaid
+flowchart TD
+    %% Top-down journey highlighting conversion gate and operational safeguards
+    A["Urgent Trigger: Exam, Interview, KYC, or Travel"] --> B["In-App Upload and Live Page Preview"]
+    B --> G{"Trust and Spec Gate Passed?"}
+    G -->|"No: crop fear or privacy anxiety"| X["Drop-Off Risk"]
+    G -->|"Yes: auto-delete badge visible"| C["Configure B&W or Color, Duplex, and Cross-Sell Folder"]
+    C --> D["Dark-Store Pod Print and Seal (p90 ≤ 3.5 min)"]
+    D --> E["Last-Mile Dispatch: Bundled or Standalone"]
+    E --> F["Delivered + Deletion Timestamp Receipt"]
+```
+
+---
+
+## Unit Economics Summary (Illustrative Base Case @ 45 Orders/Day/Store)
+
+| Line Item (INR / Order) | Standalone | Bundled (w/ Grocery) | Blended (65% / 35%) |
+|---|---:|---:|---:|
+| **Net Print Revenue (Subtotal + ₹19 fee)** | **₹95.00** | **₹76.00** | **₹88.35** |
+| Direct Variable Cost (Paper, Toner, Sleeve, Labor, PG) | −₹29.50 | −₹29.50 | −₹29.50 |
+| **Gross Profit (Before Delivery)** | **₹65.50** (68.9%) | **₹46.50** (61.2%) | **₹58.85** (66.6%) |
+| Last-Mile Rider Cost Allocation | −₹38.00 | −₹6.00 | −₹26.80 |
+| **CM1 (Before Fixed Store Cost)** | **₹27.50** (28.9%) | **₹40.50** (53.3%) | **₹32.05** (36.3%) |
+| Fixed Store Cost Allocation (₹300/day ÷ 45) | −₹6.67 | −₹6.67 | −₹6.67 |
+| **CM2 (Fully Loaded Contribution Margin)** | **₹20.83** (21.9%) | **₹33.83** (44.5%) | **₹25.38** (28.7%) |
+
+> *Full cost breakdown, ₹1.0L hardware depreciation schedule, volume curve, and AOV × rider surge stress tests live in [docs/04-unit-economics.md](docs/04-unit-economics.md).*
 
 ---
 
@@ -34,26 +88,11 @@
 
 | # | Hypothesis | Risk Type | Target Validation Threshold | Discovery Verdict & Next Test |
 |---|---|---|---|---|
-| **H1** | Urban users experience acute friction during urgent print moments (last-minute submissions, interviews, KYC) and will pay a ₹19 convenience fee for 10-min delivery. | Desirability | ≥ 35% of surveyed target users report paying ≥ ₹50–₹100 in emergency commute/delay cost in the past 60 days. | **Validate via Wizard-of-Oz / Fake-Door** inside 5 college-adjacent & tech-park pin codes. |
-| **H2** | Privacy anxiety (files sitting on a shopkeeper's WhatsApp/PC) blocks professionals and legal filers from using neighborhood shops. | Desirability / Trust | ≥ 50% of legal/remote-work interviewees rank "auto-delete after print" in top-2 selection criteria. | **Build into MVP day 1**: ephemeral signed URLs + hard-delete on print-complete webhook. |
-| **H3** | Adding printouts won't breach Zepto's 10-minute pick-pack-dispatch SLA during dinner/morning grocery peaks. | Feasibility | Print job queue-to-sleeve time p90 ≤ 3.5 min without degrading grocery dispatch p90 by > 20 sec. | **Isolate workflow**: dedicated print-pod alert + cap color/photo batch size in MVP (≤ 50 pages). |
-| **H4** | Unit economics stay contribution-positive on standalone ₹95 orders and break even well below 20 orders/day/store. | Viability | Standalone CM1 ≥ ₹20/order and break-even ≤ 15 orders/day/store. | **Pass on paper** (₹27.50 standalone CM1, 11 orders/day break-even). Stress-test AOV & rider cost in pilot. |
-| **H5** | Bundling print with stationery/essentials lifts basket size and subsidizes delivery economics. | Viability | ≥ 25% of print orders attach at least 1 non-print SKU (folder, pen, coffee, snack) within 60 days. | **Instrument checkout cross-sell** ("Add transparent A4 folder — ₹25") in Phase 1 pilot. |
-
----
-
-## User Journey & Opportunity Map
-
-```mermaid
-flowchart LR
-    A["Trigger: Urgent doc needed<br/>(Exam, Interview, KYC, Boarding)"] --> B["Upload & Preview<br/>(PDF/JPG from phone, zero WhatsApp)"]
-    B --> C{"Trust & Spec Gate<br/>Auto-delete badge + Live Preview"}
-    C -->|Confident| D["Configure & Bundle<br/>(B&W/Color, Duplex, +Folder/Coffee)"]
-    C -->|Uncertain| X["Drop-off Risk<br/>(Wrong crop / Privacy fear)"]
-    D --> E["Dark-Store Print Pod<br/>(Auto-queued, sealed kraft sleeve)"]
-    E --> F["10-Min Last-Mile Dispatch<br/>(Standalone or Grocery Rider)"]
-    F --> G["Delivered & Purged<br/>(File auto-deleted + receipt)"]
-```
+| **H1** | Urban users pay a ₹19 convenience fee for 10-min delivery during urgent print moments. | Desirability | ≥ 35% report ≥ ₹50–₹100 emergency delay/commute cost in past 60 days. | Validate via fake-door smoke test in 5 pilot pin codes. |
+| **H2** | Privacy fear (files on a shopkeeper's WhatsApp/PC) blocks sensitive ID/work printing. | Desirability / Trust | ≥ 50% of legal/remote interviewees rank auto-delete in top-2 criteria. | Ship ephemeral signed URLs + hard-delete receipt in MVP day 1. |
+| **H3** | Printouts won't breach Zepto's 10-min grocery SLA during peaks. | Feasibility | Queue-to-sleeve p90 ≤ 3.5 min; grocery dispatch regression ≤ +20 sec. | Isolate RAM print pod + 50-page cap + peak bundled-only toggle. |
+| **H4** | Unit economics stay profitable standalone and break even under 15 orders/day. | Viability | Standalone CM1 ≥ ₹20; break-even ≤ 15 orders/day/store. | Pass on paper (₹27.50 CM1, 10 blended / 11 standalone BEP). |
+| **H5** | Bundling print with stationery/essentials lifts basket size and margin. | Viability | ≥ 25% of print orders attach ≥ 1 non-print SKU within 60 days. | Instrument 1-tap folder/pen/coffee cross-sell tray in Phase 1 pilot. |
 
 ---
 
@@ -62,8 +101,8 @@ flowchart LR
 | Deliverable | Purpose |
 |---|---|
 | [01 — Market Sizing & Competitive Landscape](docs/01-market-and-competitors.md) | Bottom-up India TAM/SAM/SOM estimates, competitor matrix (Blinkit Print, local shops, Printo, campus kiosks), and positioning 2×2. |
-| [02 — User Research Synthesis](docs/02-user-research-synthesis.md) | Structured personas, Jobs-to-be-Done (JTBD) canvas, pain-point synthesis, and interview protocol *(simulated templates clearly labeled)*. |
-| [03 — PRD & MVP Specification](docs/03-prd-and-mvp.md) | Problem statement, Opportunity Solution Tree, MVP vs Fast-Follow vs Out-of-Scope, user stories/AC, privacy/auto-deletion model, dark-store ops constraints, metrics & experiment plan. |
+| [02 — User Research Synthesis](docs/02-user-research-synthesis.md) | Structured personas, Jobs-to-be-Done (JTBD) canvas, pain-point synthesis, and Sprint 0 interview protocol *(simulated templates clearly labeled)*. |
+| [03 — PRD & MVP Specification](docs/03-prd-and-mvp.md) | Problem statement, Opportunity Solution Tree, MVP vs Fast-Follow vs Out-of-Scope, user stories/AC, zero-retention privacy model, dark-store ops constraints, metrics & experiment plan. |
 | [04 — Unit Economics & Sensitivity Model](docs/04-unit-economics.md) | Standalone vs bundled per-order economics, hardware capex amortization, break-even analysis, and sensitivity matrices. |
-| [Interactive Slide Deck](deck/index.html) | Standalone daylight-editorial HTML presentation (10 slides, keyboard arrow navigation, zero external dependencies). |
+| [Interactive Slide Deck](deck/index.html) | Standalone daylight-editorial HTML presentation (10 slides, inline SVG charts, print/PDF styles, keyboard arrow navigation, zero external dependencies). |
 | [3-Minute Loom Walkthrough Script](loom-script.md) | Slide-by-slide speaker script with timing and visual cues. |

@@ -21,17 +21,18 @@ Prove that Zepto can deliver urgent document and photo prints from dark stores *
 
 ```mermaid
 flowchart TD
-    O["Desired Outcome<br/>25+ profitable print orders/day/store<br/>without breaking 10-min grocery SLA"]
+    %% Opportunity Solution Tree mapping target outcome to MVP bets
+    O["Desired Outcome: 25+ profitable print orders/day/store without breaking 10-min grocery SLA"]
 
-    O --> Op1["Opp 1: Urgent off-hours access<br/>(7–9 AM & 8:30–11 PM)"]
-    O --> Op2["Opp 2: Privacy anxiety on IDs<br/>& confidential PDFs"]
-    O --> Op3["Opp 3: Formatting errors &<br/>creased/wet transit damage"]
-    O --> Op4["Opp 4: Standalone rider cost<br/>compresses small-cart margin"]
+    O --> Op1["Opp 1: Urgent off-hours access (7-9 AM and 8:30-11 PM)"]
+    O --> Op2["Opp 2: Privacy anxiety on IDs and confidential PDFs"]
+    O --> Op3["Opp 3: Formatting errors and creased or wet transit damage"]
+    O --> Op4["Opp 4: Standalone rider cost compresses small-cart margin"]
 
-    Op1 --> S1["Dark-store printer pod<br/>(auto-queue, 6 AM–11 PM+)"]
-    Op2 --> S2["Zero-retention pipeline<br/>(signed URLs + auto-delete receipt)"]
-    Op3 --> S3["In-app live page preview +<br/>rigid kraft/poly A4 sleeve"]
-    Op4 --> S4["₹19 standalone fee +<br/>1-tap stationery/grocery bundling"]
+    Op1 --> S1["Dark-store printer pod (auto-queue, 6 AM-11 PM+)"]
+    Op2 --> S2["Zero-retention pipeline (signed URLs + auto-delete receipt)"]
+    Op3 --> S3["In-app live page preview + rigid kraft/poly A4 sleeve"]
+    Op4 --> S4["INR 19 standalone fee + 1-tap stationery/grocery bundling"]
 ```
 
 ---
