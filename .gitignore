@@ -1,0 +1,19 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary / Build
+tmp/
+temp/
+*.log
+*.tmp
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
