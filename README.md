@@ -4,6 +4,8 @@ a 0-to-1 product discovery case study evaluating 10-minute on-demand document, p
 
 all market sizing, unit economics, and research templates are illustrative bottom-up estimates or clearly labeled simulated artifacts — not proprietary Zepto data.
 
+![zepto print interactive deck](./assets/preview.png)
+
 ## key numbers (illustrative base case)
 
 | metric | estimate | basis |
