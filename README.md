@@ -1,16 +1,30 @@
-# Zepto Print — 0-to-1 Product Discovery Case Study
+<div align="center">
+
+# Zepto Print
+
+**0-to-1 product discovery evaluating 10-minute on-demand printing from existing urban dark stores.**
 
 [![CI](https://github.com/iHarshalDawande/zepto-product-discovery/actions/workflows/ci.yml/badge.svg)](https://github.com/iHarshalDawande/zepto-product-discovery/actions/workflows/ci.yml)
-![License: MIT](https://img.shields.io/badge/License-MIT-117A4B?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/iHarshalDawande/zepto-product-discovery?style=flat-square&color=1858D6)
-![0-to-1 Product Discovery](https://img.shields.io/badge/Stage-0--to--1%20Product%20Discovery-5A189A?style=flat-square)
-![10-Slide Deck](https://img.shields.io/badge/Deck-10%20Interactive%20Slides-5A189A?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-0f766e?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/iHarshalDawande/zepto-product-discovery?style=flat-square&color=1d4ed8)
+![Deck](https://img.shields.io/badge/Deck-10%20Interactive%20Slides-5A189A?style=flat-square)
 
-> **In Plain English:** A product strategy case study exploring whether Zepto can print and deliver urgent documents, photos, and school assignments from its dark stores in 10 minutes.
+[Summary](#executive-summary) · [Metrics](#headline-metrics-callout-illustrative-base-case) · [Architecture](#end-to-end-dark-store-fulfillment--privacy-architecture) · [Interactive Deck](deck/index.html)
 
-> **Thought Process & Trade-offs (Hiring Managers):** Rather than pitching features first, I anchored the bet on **unit economics (10 orders/day break-even, ~80-day payback)**, **off-peak capacity utilization**, and **zero-retention privacy** as the core moat over local print shops. Research artifacts are explicitly labeled as simulated templates (no fabricated quotes). **Next:** 2-store pilot smoke test measuring attach rate and grocery dispatch regression.
+</div>
 
-> **Executive Memo Framing:** Independent 0-to-1 product discovery and strategy case study evaluating an on-demand 10-minute document, photo, and academic printing vertical inside Zepto dark stores. *All market sizing, unit economics, and research templates are illustrative bottom-up estimates or explicitly labeled simulated discovery artifacts—not proprietary Zepto data or a course submission.*
+<br/>
+
+<details>
+<summary><strong>Framing, assumptions & validation plan</strong></summary>
+
+<br/>
+
+- **Independent case study:** Not affiliated with Zepto. All market sizing, unit economics, and research templates are transparent bottom-up estimates or explicitly labeled simulated artifacts — zero fabricated quotes.
+- **Core bet:** Rather than leading with features, the case anchors on **10 orders/day break-even (~80-day payback)**, off-peak dark-store utilization, and a zero-retention auto-delete pipeline as the trust moat over local print shops.
+- **What's next:** A 2-store pilot smoke test measuring attach rate and grocery dispatch SLA regression.
+
+</details>
 
 ---
 
@@ -110,3 +124,13 @@ flowchart TD
 | [04 — Unit Economics & Sensitivity Model](docs/04-unit-economics.md) | Standalone vs bundled per-order economics, hardware capex amortization, break-even analysis, and sensitivity matrices. |
 | [Interactive Slide Deck](deck/index.html) | Standalone daylight-editorial HTML presentation (10 slides, inline SVG charts, print/PDF styles, keyboard arrow navigation, zero external dependencies). |
 | [3-Minute Loom Walkthrough Script](loom-script.md) | Slide-by-slide speaker script with timing and visual cues. |
+
+---
+
+<div align="center">
+  <a href="https://github.com/iHarshalDawande">
+    <img src="./assets/hrshl-mark.png" alt="hrshl." width="110" />
+  </a>
+  <br/>
+  <sub>Built by <a href="https://github.com/iHarshalDawande">Harshal Dawande</a> · <a href="https://github.com/iHarshalDawande/portfolio-showcase-site">Portfolio</a> · MIT License</sub>
+</div>
