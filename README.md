@@ -1,10 +1,14 @@
 # Zepto Print — 0-to-1 Product Discovery Case Study
 
+[![CI](https://github.com/iHarshalDawande/zepto-product-discovery/actions/workflows/ci.yml/badge.svg)](https://github.com/iHarshalDawande/zepto-product-discovery/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/License-MIT-117A4B?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/iHarshalDawande/zepto-product-discovery?style=flat-square&color=1858D6)
 ![0-to-1 Product Discovery](https://img.shields.io/badge/Stage-0--to--1%20Product%20Discovery-5A189A?style=flat-square)
-![Quick Commerce](https://img.shields.io/badge/Domain-Quick%20Commerce-1B7F5C?style=flat-square)
-![Unit Economics](https://img.shields.io/badge/Model-Unit%20Economics%20Verified-171717?style=flat-square)
 ![10-Slide Deck](https://img.shields.io/badge/Deck-10%20Interactive%20Slides-5A189A?style=flat-square)
-![3-Min Script](https://img.shields.io/badge/Walkthrough-3--Min%20Script-1B7F5C?style=flat-square)
+
+> **In Plain English:** A product strategy case study exploring whether Zepto can print and deliver urgent documents, photos, and school assignments from its dark stores in 10 minutes.
+
+> **Thought Process & Trade-offs (Hiring Managers):** Rather than pitching features first, I anchored the bet on **unit economics (10 orders/day break-even, ~80-day payback)**, **off-peak capacity utilization**, and **zero-retention privacy** as the core moat over local print shops. Research artifacts are explicitly labeled as simulated templates (no fabricated quotes). **Next:** 2-store pilot smoke test measuring attach rate and grocery dispatch regression.
 
 > **Executive Memo Framing:** Independent 0-to-1 product discovery and strategy case study evaluating an on-demand 10-minute document, photo, and academic printing vertical inside Zepto dark stores. *All market sizing, unit economics, and research templates are illustrative bottom-up estimates or explicitly labeled simulated discovery artifacts—not proprietary Zepto data or a course submission.*
 
